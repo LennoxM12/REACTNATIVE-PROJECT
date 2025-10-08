@@ -44,7 +44,7 @@ export default function App() {
   return (
     <ScrollView contentContainerStyle={styles.scrollContainer}>
       <View style={styles.screen}>
-        {/* LANDING PAGE */}
+        
         {page === "landing" && (
           <>
             <Text style={styles.tagline}>A New Culinary Experience Every Day</Text>
@@ -64,7 +64,7 @@ export default function App() {
           </>
         )}
 
-        {/* PROFILE CREATION PAGE */}
+       
         {page === "profile" && (
           <>
             <View style={styles.logoContainer}>
@@ -129,7 +129,7 @@ export default function App() {
           </>
         )}
 
-        {/* MENU PAGE */}
+       
         {page === "menu" && (
           <>
             <View style={styles.menuHeader}>
@@ -182,7 +182,7 @@ const styles = StyleSheet.create({
     minHeight: '100%',
   },
 
-  // LANDING PAGE STYLES
+
   tagline: {
     marginBottom: 40,
     fontStyle: "italic",
@@ -222,7 +222,7 @@ const styles = StyleSheet.create({
     color: "#fff",
   },
 
-  // PROFILE PAGE STYLES
+  
   logoContainer: {
     position: "absolute",
     top: 50,
